@@ -111,7 +111,7 @@ joblib.dump(model, "baseline_tfidf_lr.pkl")
 ### **1. Clone the Repository**
 
 ```bash
-git clone https://github.com/yourusername/Fake-News-Detection.git
+git clone https://github.com/dubey233445/Fake-News-Detection.git
 cd Fake-News-Detection
 ```
 
@@ -126,13 +126,13 @@ pip install -r requirements.txt
 You can use either the Jupyter Notebook or Python script:
 
 ```bash
-jupyter notebook Fake_News_Detection.ipynb
+jupyter notebook.ipynb
 ```
 
 or
 
 ```bash
-python main.py
+python app.py
 ```
 
 ### **4. Predict on Custom Text**
@@ -219,26 +219,20 @@ The model performs exceptionally well, effectively distinguishing fake and real 
 
 ---
 
-## 👤 Author
+##  Author
 
 **Name:** Ashish Dubey  
-**Internship:** Growfinix Technology  
-**LinkedIn:** [linkedin.com/in/ashishdubey](https://linkedin.com/in/ashishdubey)  
-**GitHub:** [github.com/yourusername](https://github.com/yourusername)  
-**Email:** your-email@example.com  
-
----
 
 ## 🗂️ Repository Structure
 
 ```text
 Fake-News-Detection/
 │
-├── Fake_News_Detection.ipynb      # Jupyter notebook (model training & analysis)
+├── notebook.ipynb                 # Jupyter notebook (model training & analysis)
 ├── baseline_tfidf_lr.pkl          # Saved trained model
 ├── requirements.txt               # Dependencies
 ├── README.md                      # Documentation
-└── main.py                        # (Optional) Script for prediction
+└── app.py                         # (Optional) Script for prediction
 ```
 
 ---
@@ -248,8 +242,8 @@ Fake-News-Detection/
 Save this as **README.md** in your main project folder.  
 Keep these files together:
 
-- `Fake_News_Detection.ipynb`  
+- `notebook.ipynb`  
 - `baseline_tfidf_lr.pkl`  
 - `requirements.txt`  
 - `README.md`  
-- *(Optional)* `main.py`
+- *(Optional)* `app.py`
